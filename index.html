@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajahmundry-Steels</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+
+</head>
+
+<body>
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+        <button class="theme-btn default" onclick="setTheme('default')" title="Steel Blue & Orange"></button>
+        <button class="theme-btn monochrome" onclick="setTheme('monochrome')" title="Black & White"></button>
+        <button class="theme-btn industrial" onclick="setTheme('industrial')" title="Industrial Yellow"></button>
+        <button class="theme-btn teal" onclick="setTheme('teal')" title="Teal & Copper"></button>
+        <button class="theme-btn navy" onclick="setTheme('navy')" title="Navy & Gold"></button>
+        <button class="theme-btn crimson" onclick="setTheme('crimson')" title="Charcoal & Crimson"></button>
+    </div>
+
+    <!-- Navbar -->
+    <div class="steel-nav-wrapper">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg steel-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#home">
+                        <img src="./assets/img/rjy_steels.png" style="width:50px;" alt="RJY Steels" class="d-black d-md-none">
+                        <img src="./assets/img/rjy_steels.png"  alt="RJY Steels " class="d-none d-md-black">
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarContent">
+                        <ul class="navbar-nav ms-auto align-items-lg-center">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#home">
+                                    <i class="bi bi-house-fill"></i>
+                                    <span>Home</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#about">
+                                    <i class="bi bi-info-circle-fill"></i>
+                                    <span>About</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#services">
+                                    <i class="bi bi-grid-3x3-gap-fill"></i>
+                                    <span>Services</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#projects">
+                                    <i class="bi bi-images"></i>
+                                    <span>Portfolio</span>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#contact" class="btn btn-steel-quote">
+                                    <span>
+                                        <i class="bi bi-envelope-fill"></i>
+                                        Contact
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="main_img" id="home">
+        <img src="./assets/img/RAJAHMUNDRY_1.png" alt="Steel Manufacturing" class="img-fluid ">
+       
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label fade-in-up delay-2">About Us</span>
+                <h2 class="section-title fade-in-down">62+ Years of Trusted Excellence</h2>
+                <p class="section-description fade-in-down">
+                    Over six decades of experience delivering reliable and high-quality steel materials.
+                </p>
+            </div>
+
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6 slide-in-left">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&h=1000&fit=crop" alt="Steel Excellence">
+                        <div class="about-badge">
+                            <h3>62+</h3>
+                            <p>Years</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 slide-in-right">
+                    <div class="about-content">
+                        <h3>Commitment to Quality Steel</h3>
+                        <p>
+                            Rajahmundry Steels is a trusted name in the steel industry with over 62+ years of experience in supplying high-quality steel products. We have built a strong reputation by delivering reliable, durable, and certified steel materials for residential, commercial, and industrial projects.
+                        </p>
+                        <p>
+                            With deep industry knowledge and a customer-first approach, we ensure timely delivery, competitive pricing, and consistent quality.
+                        </p>
+
+                        <div class="about-features">
+                            <div class="feature-item fade-in-up">
+                                <div class="feature-icon">
+                                    <i class="bi bi-award-fill"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h5>62+ Years of Trusted Excellence</h5>
+                                    <p>With over six decades of industry experience, Rajahmundry Steels has earned long-term trust.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item fade-in-up">
+                                <div class="feature-icon">
+                                    <i class="bi bi-truck"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h5>Reliable Supply & Timely Delivery</h5>
+                                    <p>We ensure continuous availability with prompt and dependable delivery.</p>
+                                </div>
+                            </div>
+
+                            <div class="feature-item fade-in-up">
+                                <div class="feature-icon">
+                                    <i class="bi bi-shield-check"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h5>Quality, Safety & Customer Focus</h5>
+                                    <p>Our customer-first approach and strict quality standards make us a preferred partner.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Mission Section -->
+    <div class="mvg-main-wrapper">
+        <div class="container">
+            <div class="mvg-card-container">
+                <div class="mvg-top-header fadeInDown delay-4">
+                    <h1>Forging the Future</h1>
+                    <p>Strength, Integrity, and Innovation in Steel Manufacturing</p>
+                </div>
+
+                <div class="mvg-nav-tabs fadeInDown delay-4">
+                    <button class="mvg-tab-trigger mvg-active" onclick="switchMvgTab(event, 'mvg-mission')">
+                        <i class="fas fa-industry"></i> <span>Our Mission</span>
+                    </button>
+                    <button class="mvg-tab-trigger" onclick="switchMvgTab(event, 'mvg-vision')">
+                        <i class="fas fa-mountain-city"></i> <span>Our Vision</span>
+                    </button>
+                </div>
+
+                <div class="mvg-display-area">
+                    <div class="mvg-content-panel mvg-active" id="mvg-mission">
+                        <div class="mvg-flex-row">
+                            <div class="mvg-image-box">
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800" alt="Steel Production">
+                            </div>
+                            <div class="mvg-text-box">
+                                <h2>Our Mission</h2>
+                                <p>To supply high-quality and certified steel products that support strong, safe, and long-lasting construction projects.</p>
+                                <ul class="mvg-list">
+                                    <li>Deliver reliable and durable steel materials.</li>
+                                    <li>Maintain consistent quality standards.</li>
+                                    <li>Ensure timely supply and fair pricing.</li>
+                                    <li>Build long-term trust with customers.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mvg-content-panel" id="mvg-vision">
+                        <div class="mvg-flex-row">
+                            <div class="mvg-image-box">
+                                <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800" alt="Steel Vision">
+                            </div>
+                            <div class="mvg-text-box">
+                                <h2>Our Vision</h2>
+                                <p>To be the most trusted steel supplier in the region, known for quality, reliability, and customer satisfaction.</p>
+                                <ul class="mvg-list">
+                                    <li>Become a preferred steel partner for builders and contractors.</li>
+                                    <li>Set benchmarks in service and supply reliability.</li>
+                                    <li>Support sustainable and responsible construction.</li>
+                                    <li>Grow with integrity and long-term commitment.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header slide-in-up">
+                <span class="section-label">Our Products</span>
+                <h2 class="section-title">Delivering Quality Steel for Every Requirement</h2>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 col-lg-4 fade-in-down">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=250&fit=crop" class="card-img-top" alt="TMT Bars">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">TMT Steel Bars</h5>
+                            <p class="card-text">
+                                TMT bars are high-strength reinforcement steels used in residential and commercial construction. They offer excellent load-bearing capacity and earthquake resistance.
+                            </p>
+                            <a href="#" class="btn btn-steel-quote" style="padding: 10px 30px; margin: 0;">
+                                <span>Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 fade-in-down">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=400&h=250&fit=crop" class="card-img-top" alt="Structural Steel">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Structural Steel</h5>
+                            <p class="card-text">
+                                Structural steel is used for building frameworks, warehouses, factories, and bridges. It provides superior strength, stability, and durability.
+                            </p>
+                            <a href="#" class="btn btn-steel-quote" style="padding: 10px 30px; margin: 0;">
+                                <span>Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 fade-in-down">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&h=250&fit=crop" class="card-img-top" alt="MS Products">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Mild Steel (MS) Products</h5>
+                            <p class="card-text">
+                                Mild steel is widely used in fabrication, gates, grills, and industrial works. It is easy to cut, weld, and shape for multiple applications.
+                            </p>
+                            <a href="#" class="btn btn-steel-quote" style="padding: 10px 30px; margin: 0;">
+                                <span>Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 fade-in-down">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=250&fit=crop" class="card-img-top" alt="Steel Sheets">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Steel Sheets & Plates</h5>
+                            <p class="card-text">
+                                Steel sheets and plates are used for roofing, cladding, and industrial manufacturing. They are durable, weather-resistant, and long-lasting.
+                            </p>
+                            <a href="#" class="btn btn-steel-quote" style="padding: 10px 30px; margin: 0;">
+                                <span>Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 fade-in-down">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1487700160041-babef9c3cb55?w=400&h=250&fit=crop" class="card-img-top" alt="Binding Wire">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Binding Wire & Accessories</h5>
+                            <p class="card-text">
+                                Binding wire and accessories are essential for reinforcement work in construction. They help secure steel bars firmly during concrete casting.
+                            </p>
+                            <a href="#" class="btn btn-steel-quote" style="padding: 10px 30px; margin: 0;">
+                                <span>Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 fade-in-down">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&h=250&fit=crop" class="card-img-top" alt="Angles and Beams">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Angles, Channels & Beams</h5>
+                            <p class="card-text">
+                                These steel sections provide structural support and balance in construction projects. Commonly used in building frames and machinery bases.
+                            </p>
+                            <a href="#" class="btn btn-steel-quote" style="padding: 10px 30px; margin: 0;">
+                                <span>Learn More</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="projects">
+        <div class="container">
+            <div class="section-header slide-in-left delay-3">
+                <span class="section-label">OUR PORTFOLIO</span>
+                <h2 class="section-title">Foundation of Strong Construction</h2>
+                <p class="section-description">
+                    Supporting residential, commercial, and industrial projects with trusted steel supply.
+                </p>
+            </div>
+        </div>
+
+        <div class="container-fluid px-3 px-md-5">
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800" alt="Architecture" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800" alt="Industrial" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800" alt="Commercial" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565688534245-05d6b5be184a?w=800" alt="Residential" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800" alt="Infrastructure" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=800" alt="Manufacturing" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?w=800" alt="Corporate" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=800" alt="Urban" class="gallery-image">
+                    <div class="gallery-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Slider -->
+    <div class="container">
+        <div class="section-header fade-in-up">
+            <span class="section-label_section">Our Partners</span>
+        </div>
+
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide fade-in-up">
+                    <img src="https://via.placeholder.com/400x250/0ea5e9/ffffff?text=Partner+1" alt="Partner 1">
+                </div>
+                <div class="swiper-slide fade-in-down">
+                    <img src="https://via.placeholder.com/400x250/f97316/ffffff?text=Partner+2" alt="Partner 2">
+                </div>
+                <div class="swiper-slide fade-in-up">
+                    <img src="https://via.placeholder.com/400x250/fbbf24/000000?text=Partner+3" alt="Partner 3">
+                </div>
+                <div class="swiper-slide fade-in-down">
+                    <img src="https://via.placeholder.com/400x250/0ea5e9/ffffff?text=Partner+4" alt="Partner 4">
+                </div>
+                <div class="swiper-slide fade-in-up">
+                    <img src="https://via.placeholder.com/400x250/f97316/ffffff?text=Partner+5" alt="Partner 5">
+                </div>
+                <div class="swiper-slide fade-in-down">
+                    <img src="https://via.placeholder.com/400x250/fbbf24/000000?text=Partner+6" alt="Partner 6">
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header fade-in-down delay-2">
+                <span class="section-label">GET IN TOUCH</span>
+                <h2 class="section-title">Contact Us Today</h2>
+                <p class="section-description">
+                    Ready to start your project? Reach out to our team for expert consultation.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="contact-card slide-in-right">
+                        <h3 style="color: var(--electric-blue); margin-bottom: 30px; font-size: 2rem;">Contact Information</h3>
+
+                        <div class="contact-info-item slide-in-left">
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Our Location</h5>
+                                <p>XRW2+HV9, Aditya Nagar, Rajamahendravaram, Andhra Pradesh 533107</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item slide-in-left">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Phone Number</h5>
+                                <p>+91 96522 39999</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item slide-in-left">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Email Address</h5>
+                                <p>rajahmundrysteels@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item slide-in-left">
+                            <div class="contact-icon">
+                                <i class="bi bi-clock-fill"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h5>Business Hours</h5>
+                                <p>Monday - Saturday: 9:00 AM - 8:00 PM<br>Saturday: 9:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 slide-in-left">
+                    <div class="contact-card">
+                        <h3 style="color: var(--electric-blue); margin-bottom: 30px; font-size: 2rem;">Send Us a Message</h3>
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <select class="form-select">
+                                        <option selected>Select Service</option>
+                                        <option value="1">TMT Steel Bars</option>
+                                        <option value="2">Structural Steel</option>
+                                        <option value="3">MS Products</option>
+                                        <option value="4">Steel Sheets</option>
+                                        <option value="5">Binding Wire</option>
+                                        <option value="6">Angles & Beams</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <input type="text" class="form-control" placeholder="Subject">
+                            </div>
+                            <div class="mb-4">
+                                <textarea class="form-control" rows="6" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-submit">
+                                <span style="position: relative; z-index: 2;">Send Message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links fade-in-up">
+                <a href="#about" class="footer-link">About</a>
+                <a href="#services" class="footer-link">Services</a>
+                <a href="#projects" class="footer-link">Projects</a>
+                <a href="#contact" class="footer-link">Contact</a>
+            </div>
+
+            <div class="social-icons fade-in-up">
+                <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+            </div>
+
+            <div class="footer-text mt-4 fade-in-up">
+                <p>&copy; 2026 Rajahmundry Steel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <script>
+        // Theme Switcher
+        function setTheme(theme) {
+            if (theme === 'default') {
+                document.documentElement.removeAttribute('data-theme');
+            } else {
+                document.documentElement.setAttribute('data-theme', theme);
+            }
+            localStorage.setItem('selectedTheme', theme);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedTheme = localStorage.getItem('selectedTheme') || 'default';
+            setTheme(savedTheme);
+        });
+
+        // Partner Swiper
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 3,
+            spaceBetween: 20,
+            loop: true,
+            grabCursor: true,
+            speed: 600,
+            autoplay: {
+                delay: 2000,
+                disableOnInteraction: false,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                576: { slidesPerView: 2 },
+                992: { slidesPerView: 3 }
+            }
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const navbarHeight = document.querySelector('.steel-nav-wrapper').offsetHeight;
+                    const targetPosition = target.offsetTop - navbarHeight - 20;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+
+                    const navbarCollapse = document.querySelector('.navbar-collapse');
+                    if (navbarCollapse.classList.contains('show')) {
+                        const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                        bsCollapse.hide();
+                    }
+                }
+            });
+        });
+
+        // Active Navigation
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const navbarHeight = document.querySelector('.steel-nav-wrapper').offsetHeight;
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - navbarHeight - 100;
+                const sectionHeight = section.offsetHeight;
+                if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Animations Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll(
+                '.fade-in, .fade-in-up, .fade-in-down, .fade-in-left, .fade-in-right,' +
+                '.slide-in-up, .slide-in-left, .slide-in-right,' +
+                '.zoom-in, .rotate-in'
+            ).forEach(el => observer.observe(el));
+        });
+
+        // Vision Mission Tabs
+        function switchMvgTab(event, contentId) {
+            document.querySelectorAll('.mvg-content-panel').forEach(panel => {
+                panel.classList.remove('mvg-active');
+            });
+
+            document.querySelectorAll('.mvg-tab-trigger').forEach(btn => {
+                btn.classList.remove('mvg-active');
+            });
+
+            document.getElementById(contentId).classList.add('mvg-active');
+            event.currentTarget.classList.add('mvg-active');
+        }
+    </script>
+</body>
+
+</html>
